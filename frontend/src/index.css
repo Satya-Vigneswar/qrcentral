@@ -31,3 +31,62 @@ code {
   -webkit-text-stroke: 1px #00bfa6; /* border color */
   color: white; /* fill color */
 }
+
+
+/* Base Card */
+.nav-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+  height: 220px;
+  border-radius: 16px;
+  background: #f8faff;
+  color: #222;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Active Card */
+.nav-card.active {
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: white !important;
+  box-shadow: 0 8px 20px rgba(0, 123, 255, 0.4);
+}
+
+/* Inner Content */
+.nav-card-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* Icon */
+.nav-card-icon {
+  width: 42px;
+  height: 42px;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.2));
+}
+
+/* Title */
+.nav-card-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Hover Effect */
+.nav-card:hover {
+  transform: translateY(-6px);
+  background: #e8f0ff; /* Light glowing background */
+  box-shadow: 0 10px 25px rgba(0, 123, 255, 0.3);
+}
+
+/* Smooth glow animation (optional) */
+.nav-card:hover .nav-card-icon {
+  filter: drop-shadow(0 0 10px rgba(0, 123, 255, 0.6));
+}

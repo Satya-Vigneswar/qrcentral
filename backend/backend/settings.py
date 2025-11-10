@@ -43,7 +43,11 @@ INSTALLED_APPS = [
     'rest_framework_simplejwt',
      #created apps
     'Register',
+    'qrgenerate',
 ]
+
+MEDIA_URL = '/media/'
+MEDIA_ROOT = BASE_DIR / 'media'
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Routes, Route, useNavigate, NavLink } from "react-router-dom";
 import Myqrcodes from "./Myqrcodes";
+import Profile from "./Profile";
 
 import Stats from "./stats";
 import Templates from "./Templates";
@@ -160,7 +161,7 @@ export default function AdminDashboard() {
                 </NavLink>
               </li>
 
-              <li className="mb-2">
+              {/* <li className="mb-2">
                 <NavLink to="/admin/dashboard/templates"
                   className={({ isActive }) =>
                     `nav-item d-flex align-items-center py-2 px-2 rounded text-decoration-none fw-semibold ${isActive ? "select-item text-primary" : "text-dark"
@@ -171,7 +172,7 @@ export default function AdminDashboard() {
                 ><i class="bi bi-layout-text-window me-2"></i>
                 {isOpen && "Templates"}
                 </NavLink>
-              </li>
+              </li> */}
 
               <li className="mb-2">
                 <NavLink to="/admin/dashboard/settings"
@@ -199,7 +200,7 @@ export default function AdminDashboard() {
                 </NavLink>
               </li>
 
-              <li className="mb-2">
+              {/* <li className="mb-2">
                 <NavLink to="/admin/dashboard/securityhistory"
                   className={({ isActive }) =>
                     `nav-item d-flex align-items-center py-2 px-2 rounded text-decoration-none fw-semibold ${isActive ? "select-item text-primary" : "text-dark"
@@ -210,7 +211,7 @@ export default function AdminDashboard() {
                 >
                 {isOpen && "SecurityHistory"}
                 </NavLink>
-              </li>
+              </li> */}
 
               <li className="mb-2">
                 <NavLink to="/admin/dashboard/contact"
@@ -260,6 +261,7 @@ export default function AdminDashboard() {
         {/* Nested routes */}
         <Routes>
           <Route index element={<Myqrcodes />} />
+          <Route path="profile" element={<Profile/>}/>
           <Route path="newqr/*" element={<NewQr/>}/>
           
           <Route path="stats" element={<Stats/>}/>

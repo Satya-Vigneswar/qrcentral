@@ -8,7 +8,7 @@ from rest_framework.decorators import api_view
 from rest_framework.permissions import AllowAny
 
 from django.contrib.auth import get_user_model
-from .serializers import AdminRegisterSerializer,LoginSerializer
+from .serializers import AdminRegisterSerializer,LoginSerializer,UsersSerializer
 from rest_framework_simplejwt.tokens import RefreshToken
 
 
@@ -40,3 +40,23 @@ class LoginView(APIView):
         }, status=status.HTTP_200_OK)
 
 
+from rest_framework.decorators import api_view, permission_classes
+from rest_framework.permissions import IsAuthenticated
+from rest_framework.response import Response
+
+@api_view(['GET'])
+@permission_classes([IsAuthenticated])
+def get_user_info(request):
+    user = request.user
+    return Response({
+        "email": user.email,
+        "username": user.username
+    })
+
+from django.contrib.auth import get_user_model
+User = get_user_model()
+
+class ListUsers(generics.ListAPIView):
+   queryset = User.objects.all().order_by('-id')
+   serializer_class = UsersSerializer
+   permission_classes = [AllowAny]

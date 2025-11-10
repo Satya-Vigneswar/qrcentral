@@ -44,3 +44,15 @@ class LoginSerializer(serializers.Serializer):
         
         attrs['user'] = user
         return attrs
+    
+from django.contrib.auth import get_user_model
+User = get_user_model()
+
+class UsersSerializer(serializers.ModelSerializer):
+    date_joined = serializers.SerializerMethodField()
+    class Meta:
+        model = User
+        fields = ('id','username','email','date_joined')
+
+    def get_date_joined(self, obj):
+        return obj.date_joined.date()  # shows only YYYY-MM-DD

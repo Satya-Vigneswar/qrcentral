@@ -12,11 +12,9 @@ export default function Content() {
 
   
   return (
-    <div className="py-3">
-      <h3>Complete the content of the QR</h3>
+    <div className="py-3 max-w-md mx-auto text-center">
+      <h3 className="text-xl font-semibold mb-3">Complete the content of the QR</h3>
         
-        
-
       <main>
         <Routes>
           <Route index element={<Text />} />

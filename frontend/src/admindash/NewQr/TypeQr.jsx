@@ -14,7 +14,7 @@ export default function TypeQr() {
               <div>
                 <h5>Static QR</h5>
                 <p className="text-secondary">Reprint Required when Updating Content</p>
-              </div>
+              </div>  
             </div>
             {openStatic && (
               <ul className="list-unstyled ms-4 mt-2">
@@ -24,20 +24,13 @@ export default function TypeQr() {
                       <NavLink
                         to="/admin/dashboard/newqr/content"
                         className={({ isActive }) =>
-                          `nav-item rounded text-decoration-none d-block text-dark p-3 shadow-sm ${isActive ? "bg-primary text-white" : "bg-light text-dark"
-                          }`
+                          `nav-card ${isActive ? "active" : ""}`
                         }
-                        style={{
-                          width: "100%",
-                          height: "220px",
-                          borderRadius: "12px",
-                          display: "flex",
-                          alignItems: "center",
-                          justifyContent: "center",
-                          textAlign: "center",
-                        }}
                       >
-                       Text
+                        <div className="nav-card-content">
+                          <img src="/images/text-format.png" alt="text icon" className="nav-card-icon" />
+                          <h3 className="nav-card-title">Text</h3>
+                        </div>
                       </NavLink>
                     </li>
                   </div>
@@ -47,20 +40,13 @@ export default function TypeQr() {
                       <NavLink
                         to="/admin/dashboard/newqr/content/vcard"
                         className={({ isActive }) =>
-                          `nav-item rounded text-decoration-none d-block text-dark p-3 shadow-sm ${isActive ? "bg-primary text-white" : "bg-light text-dark"
-                          }`
+                          `nav-card ${isActive ? "active" : ""}`
                         }
-                        style={{
-                          width: "100%",
-                          height: "220px",
-                          borderRadius: "12px",
-                          display: "flex",
-                          alignItems: "center",
-                          justifyContent: "center",
-                          textAlign: "center",
-                        }}
                       >
-                        V Card
+                        <div className="nav-card-content">
+                          <img src="/images/man.png" alt="V card icon" className="nav-card-icon" />
+                          <h3 className="nav-card-title">V Card</h3>
+                        </div>
                       </NavLink>
                     </li>
                   </div>
@@ -70,20 +56,13 @@ export default function TypeQr() {
                       <NavLink
                         to="/admin/dashboard/newqr/content/url"
                         className={({ isActive }) =>
-                          `nav-item rounded text-decoration-none d-block text-dark p-3 shadow-sm ${isActive ? "bg-primary text-white" : "bg-light text-dark"
-                          }`
+                          `nav-card ${isActive ? "active" : ""}`
                         }
-                        style={{
-                          width: "100%",
-                          height: "220px",
-                          borderRadius: "12px",
-                          display: "flex",
-                          alignItems: "center",
-                          justifyContent: "center",
-                          textAlign: "center",
-                        }}
                       >
-                        URL Link
+                        <div className="nav-card-content">
+                          <img src="/images/internet.png" alt="internet icon" className="nav-card-icon" />
+                          <h3 className="nav-card-title">URL Link</h3>
+                        </div>
                       </NavLink>
                     </li>
                   </div>

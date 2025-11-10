@@ -72,10 +72,10 @@ export default function NewQr() {
                     isActive ? "select-item text-primary" : "text-dark"
                   }`
                 }
-                title={isOpen ? "" : "QR design"}
+                title={isOpen ? "" : "QR Preview"}
               >
                 <i class="bi bi-3-circle me-2"></i>
-                {isOpen && "QR design"}
+                {isOpen && "QR Preview"}
               </NavLink>
             </li>
           </ul>
